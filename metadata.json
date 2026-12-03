@@ -1,0 +1,6 @@
+{
+  "name": "LifeBeat",
+  "description": "Reproductor de música interactivo con visualizador reactivo del Juego de la Vida de Conway, listas personalizables, ecualizador de 5 bandas y control exacto de velocidad y tono.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
